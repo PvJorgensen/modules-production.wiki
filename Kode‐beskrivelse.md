@@ -6,10 +6,9 @@
 **Hændelseshåndtering:** Når brugeren trykker på "Log ind" knappen, skal validateUser()-funktionen kaldes.
 
 ## validateUser()
-**Handling:** Ved tryk på "Log ind" knappen, vil denne funktion foretage en forespørgsel til et API for at 
-    validere brugeroplysningerne.
+**Handling:** Ved tryk på "Log ind" knappen, vil denne funktion foretage en forespørgsel til et API for at validere brugeroplysningerne.
 **Validering af Brugernavn:** Hvis brugernavnet i userInput er gyldigt, kaldes funktionen passCheck().
-    **Fejl i Brugernavn:** Hvis brugernavnet ikke er gyldigt, kaldes userFeedback() for at give feedback til brugeren.
+**Fejl i Brugernavn:** Hvis brugernavnet ikke er gyldigt, kaldes userFeedback() for at give feedback til brugeren.
 
 ## passCheck()
 **Handling:** Denne funktion tjekker, om det indtastede adgangskodeværdi i passInput findes i et array af 
