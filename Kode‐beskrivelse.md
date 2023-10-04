@@ -1,4 +1,4 @@
-## Load (module - Login.js)
+# Load (module - Login.js)
 **Sektion:** Opret et Section felt som skal fungere sin form felt men undgå page reload set id til "loginForm".
 **Brugernavn Labelfelt:** Opret et labelfelt til brugernavnet med attributten name sat til "Brugernavn".
 **Brugernavn Inputfelt:** Opret et inputfelt for brugernavnet med attributten name sat til "Brugernavn" og id sat til "userInput".
@@ -10,7 +10,7 @@
 **Placering:** Alle de ovenstående elementer skal anbringes centralt under hinanden på webstedet.    
 **Hændelseshåndtering:** Når brugeren trykker på "Log ind" knappen, skal validateUser()-funktionen kaldes ved hjælp af en eventListner.
 
-## ValidateForm.js
+# ValidateForm.js
 ## validateUser()
 **Handling:** Ved tryk på "Log ind" knappen, vil denne funktion foretage en forespørgsel til et API for at validere brugeroplysningerne.    
 **Validering af Brugernavn:** Hvis brugernavnet i userInput er gyldigt, kaldes funktionen passCheck().    
