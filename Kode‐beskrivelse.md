@@ -47,10 +47,13 @@
     Fejl i Adgangskode: Hvis adgangskoden ikke er gyldig, kaldes passFeedback() for at give feedback til brugeren.
 
 ## userFeedback()
-    Handling: Hvis brugernavnet er ugyldigt, vil denne funktion markere userInput-feltet med en rød farve og vise en rød fejltekst under "Log ind" knappen for at beskrive problemet.
+    Handling: Hvis brugernavnet er ugyldigt, vil denne funktion markere userInput-feltet med en rød farve og vise en rød fejltekst under "Log ind" 
+    knappen for at beskrive problemet.
 
 ## passFeedback()
-    Handling: Hvis adgangskoden er ugyldig, vil denne funktion markere passInput-feltet med en rød farve og vise en rød fejltekst under "Log ind" knappen for at beskrive problemet.
-    Denne beskrivelse giver en mere detaljeret forståelse af, hvordan koden fungerer og de specifikke handlinger, der udføres i hver funktion. Det gør det lettere at forstå koden og dens formål.
+    Handling: Hvis adgangskoden er ugyldig, vil denne funktion markere passInput-feltet med en rød farve og vise en rød fejltekst under "Log ind" knappen 
+    for at beskrive problemet.
+    Denne beskrivelse giver en mere detaljeret forståelse af, hvordan koden fungerer og de specifikke handlinger, der udføres i hver funktion. Det gør 
+    det lettere at forstå koden og dens formål.
 
 
