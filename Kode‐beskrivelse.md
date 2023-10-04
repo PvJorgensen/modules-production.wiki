@@ -48,3 +48,5 @@ Handling: Hvis brugernavnet er ugyldigt, vil denne funktion markere userInput-fe
 passFeedback()
 Handling: Hvis adgangskoden er ugyldig, vil denne funktion markere passInput-feltet med en rød farve og vise en rød fejltekst under "Log ind" knappen for at beskrive problemet.
 Denne beskrivelse giver en mere detaljeret forståelse af, hvordan koden fungerer og de specifikke handlinger, der udføres i hver funktion. Det gør det lettere at forstå koden og dens formål.
+
+du er en prut
