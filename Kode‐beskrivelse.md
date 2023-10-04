@@ -1,5 +1,5 @@
 ## Load
-### Brugernavn Inputfelt: Opret et inputfelt for brugernavnet med attributten name sat til "Brugernavn" og 
+**Brugernavn Inputfelt:** Opret et inputfelt for brugernavnet med attributten name sat til "Brugernavn" og 
     id sat til "userInput".
 **Password Inputfelt:** Opret et inputfelt for adgangskoden med attributten name sat til "Password" og id 
     sat til "passInput".
