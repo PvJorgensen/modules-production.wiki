@@ -4,7 +4,7 @@
 **Password Inputfelt:** Opret et inputfelt for adgangskoden med attributten name sat til "Password" og id 
     sat til "passInput".
 **Login Knap:** Opret en knap med teksten "Log ind".
-**Placering:** Alle de ovenstående elementer skal anbringes centralt under hinanden på webstedet.
+    **Placering:** Alle de ovenstående elementer skal anbringes centralt under hinanden på webstedet.
     Hændelseshåndtering: Når brugeren trykker på "Log ind" knappen, skal validateUser()-funktionen kaldes.
 
 ## validateUser()
